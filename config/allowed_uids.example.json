@@ -1,0 +1,14 @@
+{
+  "tags": [
+    {
+      "uid": "04:A1:B2:C3",
+      "label": "Primary Keyfob",
+      "enabled": true
+    },
+    {
+      "uid": "DE:AD:BE:EF",
+      "label": "Backup Card",
+      "enabled": true
+    }
+  ]
+}
